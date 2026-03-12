@@ -1,0 +1,10 @@
+/**
+ * 404
+ *
+ */
+export default {
+  path: '/404',
+  sort: 1,
+  component: () => import('@/views/404.vue'),
+  hidden: true,
+}

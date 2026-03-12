@@ -1,0 +1,189 @@
+/*布局的样式  需对照app-main页面中的样式*/
+/* #app .header-container {
+  height: 7%;
+} */
+#app .content-container {
+  position: relative;
+  height: 100%;
+}
+#app .sidebar-container {
+  position: absolute;
+  height: 100%;
+}
+#app .main-container {
+  min-height: 100%;
+  max-height: 100%;
+}
+.admin_dialog .el-form-item__label {
+  width: 120px;
+}
+.jh_alarmInterval .el-input__inner {
+  width: 50px !important;
+}
+
+.admin_wrapper .el-form-item {
+  margin-bottom: 5px !important;
+}
+
+.el-dialog .el-form-item {
+  margin-bottom: 18px !important;
+}
+
+/*顶部搜索栏样式*/
+.search-header-style {
+  display: flex;
+  flex-wrap: wrap;
+  padding-top: 6px;
+  margin-left: -10px;
+  // margin-right: -10px;
+  padding-left: 16px;
+  .form-seach-button{
+    margin-left: auto;
+  }
+}
+/*搜索栏修改defult button样式为白底蓝字*/
+.search-header-style .el-button--default {
+  color: #409eff;
+}
+
+.th-is-required > div:before {
+  content: '*';
+  color: #f56c6c;
+  margin-right: 4px;
+}
+
+/*每一块的文字和竖栏*/
+.signal-title {
+  display: flex;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-left: 2%;
+  align-items: baseline;
+}
+.signal-bar {
+  width: 4px;
+  height: 15px;
+  background: #429efd;
+}
+
+.myDialogTitleWrap {
+  display: flex;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-left: 2%;
+}
+
+.myDialogTitleBar {
+  width: 4px;
+  height: 15px;
+  background: #429efd;
+}
+
+/*蓝色的标题样式*/
+.title-bar {
+  margin: 14px 0;
+  border-left: 5px solid #409eff;
+  padding-left: 10px;
+  font-size: 16px;
+  line-height: 1;
+  color: #409eff;
+  text-align: left;
+}
+
+.table-rowBtn {
+  margin-left: 0 !important;
+  color: #409eff;
+  font-size: 12px;
+  cursor: pointer;
+  display: contents !important;
+}
+
+.table-rowBtn:not(:last-child):after {
+  content: '|';
+  color: #e1e4ea;
+  margin: 0 8px;
+}
+.table-textBtn:not(:last-child):after {
+  content: '|';
+  color: #e1e4ea;
+  margin: 0 8px;
+}
+
+.table-delBtn:hover {
+  color: red;
+}
+
+.table-editable .el-input,
+.table-editable .el-select {
+  width: 86%;
+}
+
+.wrap-text {
+  display: block;
+  white-space: normal;
+  word-break: break-all;
+  text-align: left;
+  line-height: 1;
+}
+
+/*相邻的type=text 按钮marginLeft为0*/
+.table-textBtn + .table-textBtn {
+  margin-left: 0 !important;
+}
+
+.del-btn:hover {
+  color: red;
+  background-color: transparent;
+  border-color: red;
+}
+
+/*选择设备*/
+.device-radio {
+  min-width: 72px;
+  white-space: nowrap;
+  margin: 0 15px 18px 0 !important;
+}
+.d-count-bar {
+  margin: 22px 0 16px;
+}
+.d-item-tag {
+  min-width: 52px;
+  margin: 0 8px 10px 0;
+}
+.d-ellipsis {
+  text-align: center;
+}
+
+/*框选的样式*/
+.select-area-box {
+  margin: 0 -20px;
+  border: 1px dashed #dcdfe6;
+  position: relative;
+  user-select: none;
+  &::before {
+    content: 'Support mouse box selection';
+    position: absolute;
+    top: 4px;
+    left: 20px;
+    color: #606266;
+    font-size: 14px;
+  }
+  > .select-area-mask {
+    position: absolute;
+    background: #409eff;
+    opacity: 0.4;
+    transform-origin: 0 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  > .el-checkbox-group {
+    margin: 30px 30px 0 30px;
+  }
+  .el-checkbox__inner,
+  .el-checkbox__inner::after {
+    transition: none !important;
+  }
+}

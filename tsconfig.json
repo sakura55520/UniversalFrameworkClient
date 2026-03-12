@@ -1,0 +1,18 @@
+{
+  // "compilerOptions": {
+  //   "skipLibCheck": true, // 跳过库文件的类型检查
+  //   "noEmitOnError": false // 即使有类型错误也继续打包
+  // },
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.vitest.json"
+    }
+  ]
+}

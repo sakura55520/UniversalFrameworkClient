@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VES</title>
+  </head>
+  <script>
+    window.onload = function () {
+      // const urlParams = new URLSearchParams(window.location.search)
+      // const param1 = urlParams.get('token') // 获取名为param1的参数值
+      // console.log('test123', param1)
+      // if (param1) {
+      //   sessionStorage.setItem('Admin-Token', param1)
+      //   // const newUrl = window.location.origin + window.location.pathname
+      //   // window.history.replaceState({}, document.title, newUrl)
+      // }
+
+      const changeFavicon = link => {
+        let $favicon = document.querySelector('link[rel="icon"]');
+        if ($favicon !== null) {
+          $favicon.href = link;
+        } else {
+          $favicon = document.createElement("link");
+          $favicon.rel = "icon";
+          $favicon.href = link;
+          document.head.appendChild($favicon);
+        }
+      };
+      const isYunTest = /^10\.60\.120/.test(window.location.hostname) || window.location.hostname === 'localhost'
+      let favicon = `/${isYunTest ? 'favicon_yuntest' : 'favicon'}.ico`;
+      changeFavicon(favicon); // 动态修改网站图标
+    }
+  </script>
+  <body style="overflow: hidden">
+    <div id="app"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

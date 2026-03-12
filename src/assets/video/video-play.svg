@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="84px" height="84px" viewBox="0 0 84 84" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-播放</title>
+    <g id="工艺路径" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="首页icon" transform="translate(-50.000000, -141.000000)">
+            <g id="icon-播放" transform="translate(50.000000, 141.000000)">
+                <circle id="椭圆形" stroke="#FFFFFF" stroke-width="2" cx="42" cy="42" r="41"></circle>
+                <path d="M50.6641006,29.4961509 L66.9270664,53.8905996 C67.5397713,54.809657 67.2914236,56.0513957 66.3723662,56.6641006 C66.0438312,56.8831239 65.6578158,57 65.2629658,57 L32.7370342,57 C31.6324647,57 30.7370342,56.1045695 30.7370342,55 C30.7370342,54.60515 30.8539102,54.2191346 31.0729336,53.8905996 L47.3358994,29.4961509 C47.9486043,28.5770935 49.190343,28.3287458 50.1094004,28.9414507 C50.329105,29.0879204 50.5176309,29.2764463 50.6641006,29.4961509 Z" id="三角形" fill="#FFFFFF" transform="translate(49.000000, 42.000000) rotate(90.000000) translate(-49.000000, -42.000000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

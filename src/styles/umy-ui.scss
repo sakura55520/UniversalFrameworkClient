@@ -1,0 +1,49 @@
+.my-input-sc,
+.my-select-sc {
+  display: inline-block;
+  width: 100%;
+  height: 30px;
+  -webkit-appearance: none;
+  background-color: #FFFFFF;
+  background-image: none;
+  border-radius: 4px;
+  border: 1px solid #DCDFE6;
+  box-sizing: border-box;
+  color: #606266;
+  font-size: 14px;
+  line-height: 28px;
+  outline: none;
+  padding: 0 15px;
+  vertical-align: bottom;
+  position: relative;
+}
+.my-select-sc {
+  > i {
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    margin-top: -7px;
+    color: #c0c4cc;
+    font-size: 14px;
+    transform: rotate(180deg);
+    cursor: pointer;
+  }
+}
+.readonly-input {
+  pointer-events: none;
+}
+.required-input {
+  border-color: #F56C6C;
+  &::before {
+    content: "*";
+    font-size: 22px;
+    line-height: 36px;
+    color: #F56C6C;
+    position: absolute;
+    top: 4px;
+    left: 1px;
+  }
+}
+.elx-table--tooltip-wrapper {
+  z-index: 100000 !important;
+}

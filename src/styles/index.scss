@@ -1,0 +1,317 @@
+@import './variables.scss';
+@import './mixin.scss';
+@import './transition.scss';
+@import './element-ui.scss';
+@import './umy-ui.scss';
+@import './sidebar.scss';
+@import './dashboard.scss';
+
+body {
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    PingFang SC,
+    Hiragino Sans GB,
+    Microsoft YaHei,
+    Arial,
+    sans-serif;
+}
+.btnDanger {
+  color: #fa9393;
+  &:hover {
+    color: red;
+  }
+}
+label {
+  font-weight: 700;
+}
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+#app {
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  outline: none;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+.clearfix {
+  @include clearfix;
+}
+
+//main-container全局样式
+.app-main {
+  min-height: 100%;
+}
+
+.app-container {
+  padding: 20px;
+  background: #fff;
+}
+
+.el-dialog,
+.el-select__tags {
+  overflow: auto;
+}
+
+.th-label {
+  text-align: center;
+}
+
+.icon-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.view_wrapper {
+  padding-top: 6px;
+}
+.pre-line {
+  white-space: pre-line;
+  word-break: break-all;
+  line-height: normal;
+}
+.format-wrap {
+  white-space: normal;
+  word-break: break-all;
+  line-height: normal;
+}
+.grade-tag {
+  height: auto !important;
+  white-space: normal;
+  word-break: break-all;
+}
+.spc-chart-main {
+  background: #ffffff;
+}
+
+// chart-bar
+.chart-bar {
+  background: #ffffff;
+  border-radius: 4px;
+  border: 1px solid #dcdfe6;
+  margin: 0 10px;
+  padding-bottom: 33px;
+  > h3 {
+    padding: 0;
+    margin: 0;
+    border-bottom: 1px solid #dcdfe6;
+    font: 16px normal;
+    line-height: 50px;
+    text-align: center;
+    color: #555555;
+  }
+}
+
+.chart-table {
+  border-style: solid;
+  border-collapse: collapse;
+  border-color: #ebeef5;
+  width: 100%;
+  font-size: 14px;
+  line-height: 2;
+  text-align: center;
+  color: #555555;
+}
+
+/*看板*/
+.layout {
+  min-width: 1200px;
+  min-height: calc(100vh - 85px);
+  margin: 0 -10px;
+  overflow: scroll;
+  //overflow-y: initial;
+  background: url('../assets/board_images/bg.png') no-repeat;
+  background-size: 100% 100%;
+  padding: 10px 20px;
+}
+
+/*预览图片的弹窗*/
+.print-dialog {
+  .el-dialog__body {
+    min-height: calc(100vh - 55px);
+    background: #000000 !important;
+    text-align: center;
+  }
+  .el-image__inner {
+    width: auto;
+    max-width: 100%;
+  }
+}
+// vue-treeselect
+.vue-treeselect {
+  font-size: 14px;
+  line-height: 18px;
+  color: #606266;
+  &.vue-treeselect--open .vue-treeselect__control,
+  &.vue-treeselect--open-below .vue-treeselect__menu {
+    border-color: rgb(226, 229, 234);
+  }
+  label {
+    font-weight: normal;
+  }
+  //.vue-treeselect__option:hover {
+  //  .tree-btn {
+  //    display: inline-block;
+  //  }
+  //}
+  .tree-btn {
+    float: right;
+    //display: none;
+    height: 25px;
+  }
+  .vue-treeselect__menu-container {
+    z-index: 1 !important;
+  }
+}
+.main_body {
+  display: flex;
+  margin: 0 -14px;
+  padding: 8px 12px;
+  background: #fff;
+  .aside {
+    width: 300px;
+    padding-right: 10px;
+  }
+
+  .right_table {
+    width: 300px;
+    flex: 1;
+  }
+}
+.aside-title {
+  padding: 10px;
+  height: 44px;
+}
+
+// 黑色主题下的表格垂直滚动条
+.black-dialog {
+  .el-table {
+    .el-table__body-wrapper {
+      &::-webkit-scrollbar {
+        width: 12px !important;
+        height: auto !important;
+      }
+      
+      &::-webkit-scrollbar-track {
+        background-color: #111318 !important;
+        border-radius: 6px !important;
+      }
+      
+      &::-webkit-scrollbar-thumb {
+        background-color: #51555e !important;
+        border-radius: 6px !important;
+        &:hover {
+          background-color: #6a6e77 !important;
+        }
+      }
+    }
+  }
+  
+  // 特别针对已有的黑色主题滚动条容器
+  .el-table--scrollable-y .el-table__body-wrapper {
+    &::-webkit-scrollbar {
+      width: 12px !important;
+      height: auto !important;
+    }
+    
+    &::-webkit-scrollbar-track {
+      background-color: #111318 !important;
+      border-radius: 6px !important;
+    }
+    
+    &::-webkit-scrollbar-thumb {
+      background-color: #51555e !important;
+      border-radius: 6px !important;
+      &:hover {
+        background-color: #6a6e77 !important;
+      }
+    }
+  }
+}
+
+.batch-border {
+  margin: 0 2px;
+  padding: .35em .625em .75em;
+}
+
+/* 滚动轨道样式 */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 10px;
+}
+// ::-webkit-scrollbar-track {
+//     background-color: #fff;
+//     /* 其他样式属性，如边框等 */
+// }
+
+/* 滚动块样式 */
+::-webkit-scrollbar-thumb {
+    background-color: #CFD3DC;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+}
+// 提高选择器的优先级
+.el-table.el-table.el-table {
+  .el-table__body-wrapper.el-table__body-wrapper {
+    &::-webkit-scrollbar {
+      width: 12px !important;
+      height: auto !important;
+    }
+    
+    &::-webkit-scrollbar-track {
+      background-color: #f1f1f1 !important;
+      border-radius: 6px !important;
+    }
+    
+    &::-webkit-scrollbar-thumb {
+      background-color: #CFD3DC !important;
+      border-radius: 6px !important;
+      &:hover {
+        background-color: #aeb4bb !important;
+      }
+    }
+  }
+}

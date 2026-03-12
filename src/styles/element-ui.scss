@@ -1,0 +1,207 @@
+//to reset element-ui default css
+.el-upload {
+  input[type='file'] {
+    display: none !important;
+  }
+}
+
+.el-upload__input {
+  display: none;
+}
+
+.el-message {
+  z-index: 30000 !important;
+}
+//暂时性解决diolag 问题 https://github.com/ElemeFE/element/issues/2461
+// .el-dialog {
+//   transform: none;
+//   left: 0;
+//   position: relative;
+//   margin: 0 auto;
+// }
+
+.el-loading-fade-leave-active {
+  pointer-events: none;
+}
+
+//element ui upload
+.upload-container {
+  .el-upload {
+    width: 100%;
+    .el-upload-dragger {
+      width: 100%;
+      height: 200px;
+    }
+  }
+}
+
+.el-input--suffix {
+  &.hide-clearable .el-input__suffix {
+    display: none;
+  }
+  .el-input__inner {
+    padding-right: 15px;
+  }
+  // input[type='password'],
+  input[type='number'] {
+    & + .el-input__suffix {
+      display: none;
+    }
+  }
+}
+
+// el-dialog__body 最小高度
+.el-dialog__body {
+  min-height: 300px;
+}
+
+// el-table是空列表时, 显示空状态的图片
+.el-table__empty-block {
+  background: no-repeat url('@/assets/el/table_empty.png') 50% 42px;
+  height: 300px !important;
+  max-width: 1920px;
+}
+.el-table__empty-text {
+  margin-top: 210px;
+}
+.el-table__row.disabled {
+  color: #c0c4cc;
+}
+
+// 查看详情的弹窗样式
+.detail-dialog {
+  .el-range-editor.is-disabled,
+  .el-range-editor.is-disabled input,
+  .el-input.is-disabled .el-input__inner,
+  .el-select .el-input.is-disabled .el-input__inner:hover {
+    border-color: transparent;
+    background-color: transparent;
+    color: #606266;
+    cursor: auto;
+  }
+  .el-input__inner {
+    padding: 0 15px;
+    text-align: left;
+  }
+  .el-input.is-disabled .el-input__suffix,
+  .el-input-number.is-disabled .el-input-number__decrease,
+  .el-input-number.is-disabled .el-input-number__increase,
+  .el-checkbox__input,
+  .el-button,
+  .el-checkbox.is-disabled:not(.is-checked) {
+    display: none;
+  }
+  .el-checkbox__input.is-disabled + span.el-checkbox__label {
+    color: #606266;
+    cursor: auto;
+  }
+  .el-form-item.is-required:not(.is-no-asterisk)
+    .el-form-item__label-wrap
+    > .el-form-item__label:before,
+  .el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label:before {
+    content: ' ';
+  }
+}
+
+.el-table__fixed::before {
+  content: '';
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0px;
+  background-color: #ebeef5;
+  z-index: 4;
+}
+
+.el-collapse {
+  border: none;
+}
+.el-collapse-item__header {
+  background-color: transparent;
+}
+.el-collapse-item__wrap {
+  background-color: transparent;
+}
+// .el-cascader__dropdown {
+//   height: 98%;
+// }
+// .el-cascader-panel .el-radio {
+//   width: 100%;
+//   height: 100%;
+//   z-index: 10;
+//   position: absolute;
+//   top: 10px;
+//   right: -10px;
+// }
+
+// .el-cascader-panel .el-radio__input {
+//   visibility: hidden;
+// }
+
+// .el-cascader-panel .el-cascader-node__postfix {
+//   top: 10px;
+// }
+.el-pagination__editor {
+  width: 80px !important;
+}
+// ...existing code...
+
+/* 表格横向滚动条：默认隐藏，hover 时显示并使用中性配色 */
+.el-table__body-wrapper {
+  /* Firefox */
+  scrollbar-width: none;
+  /* IE 10+ */
+  -ms-overflow-style: none;
+}
+
+/* WebKit 浏览器默认隐藏横向滚动条高度 */
+.el-table__body-wrapper::-webkit-scrollbar {
+  height: 0;
+  background: transparent;
+}
+
+/* 鼠标移入时显示并设置样式 */
+.el-table__body-wrapper:hover {
+  /* Firefox 显示细条 */
+  scrollbar-width: thin;
+}
+
+.el-table__body-wrapper:hover::-webkit-scrollbar-track {
+  background: green;
+  border-radius: 4px;
+}
+
+.el-table__body-wrapper:hover::-webkit-scrollbar-thumb {
+  background: green; /* 非绿色，调整透明度以适配主题 */
+  border-radius: 4px;
+  border: 2px solid green; /* 留白使 thumb 更美观 */
+}
+
+/* Element Plus 自带的 el-scrollbar 覆盖（防止内置样式为绿色） */
+.el-scrollbar__bar.is-horizontal {
+  height: 8px !important;
+  opacity: 1;
+  transition: opacity .2s;
+}
+.el-scrollbar:hover .el-scrollbar__bar.is-horizontal {
+  opacity: 1;
+}
+.el-scrollbar__thumb {
+  background-color: green !important;
+}
+.el-form-item__label{
+  font-weight: bold;
+}
+/* 表格滚动条样式 - 全局生效 */
+.el-table .is-vertical .el-scrollbar__thumb{
+  width: 10px !important;
+}
+.el-table .is-vertical{
+  width: 10px;
+}
+.el-table .is-horizontal .el-scrollbar__thumb{
+  height: 10px !important;
+}
+.el-table .is-horizontal{
+  height: 10px;
+}

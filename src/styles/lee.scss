@@ -1,0 +1,170 @@
+.admin-table-wrap {
+  background: #fff;
+  // margin: 0 -14px;
+  padding: 8px 12px;
+  border-top: 1px solid #dcdcdc;
+  border-bottom: 1px solid #dcdcdc;
+  // overflow: scroll;
+  overflow: auto;
+}
+
+// 表格 表头样式
+.admin_table .el-table__header-wrapper tr {
+  // background-color:#E2E5EA!important;
+}
+.admin_table .el-table__header-wrapper th {
+  // background-color:#E2E5EA!important;
+  padding: 0;
+}
+
+.admin_table th.selectionStyle > .cell {
+  margin-left: 10px;
+}
+.admin_table th > .cell {
+  color: #606266;
+  // background-color:#E2E5EA;
+  font-size: 14px;
+  line-height: 36px !important;
+  height: 36px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+// .el-table__cell {
+//   padding: 5px !important;
+// }
+td .cell.umy-table-beyond {
+  margin-left: 10px;
+}
+
+.admin_table td > .cell {
+  line-height: 34px;
+  font-size: 12px;
+  white-space: nowrap;
+  //padding: 0 !important;
+}
+
+.admin_table .el-table__fixed-right-patch {
+  background: #e2e5ea;
+}
+
+/* 解决element-ui的table表格控件表头与内容列不对齐问题 */
+.el-table th.gutter {
+  display: table-cell !important;
+}
+
+.el-table th.is-leaf {
+  padding: 0;
+  background: #e2e5ea !important;
+}
+
+/* el-table hover 鼠标悬停*/
+// .el-table__body tr.hover-row.el-table__row--striped > td.el-table__cell,
+// .el-table__body tr.hover-row > td.el-table__cell {
+//   background-color: #ebeef5;
+// }
+// /* current-row 选中行 背景色*/
+// .el-table__body tr.current-row > td.el-table__cell {
+//   background-color: #e1f0ff;
+// }
+/* current-row hover 选中行 边框色*/
+.el-table--striped .el-table__body tr.el-table__row--striped.current-row td,
+.el-table__body tr.current-row > td,
+.el-table__body tr.current-row > td,
+.el-table__body tr.el-table__row--striped.current-row > td {
+  background-color: rgba(163, 198, 250, 0.35);
+  border-top: 1px solid #a3c6fa;
+  border-bottom: 1px solid #a3c6fa;
+}
+.el-table--striped .el-table__body tr.el-table__row--striped.current-row td:first-child,
+.el-table__body tr.current-row > td:first-child,
+.el-table__body tr.current-row > td:first-child,
+.el-table__body tr.el-table__row--striped.current-row > td:first-child {
+  border-left: 1px solid #a3c6fa;
+}
+.el-table--striped .el-table__body tr.el-table__row--striped.current-row td:last-child,
+.el-table__body tr.current-row > td:last-child,
+.el-table__body tr.current-row > td:last-child,
+.el-table__body tr.el-table__row--striped.current-row > td:last-child {
+  border-right: 1px solid #a3c6fa;
+}
+/* current-row hover 选中行悬停 背景色*/
+// .el-table__body tr.hover-row.current-row > td.el-table__cell {
+//   background-color: #d8ebff;
+// }
+/* el-table border color */
+// .el-table--border,
+// .el-table--group,
+// .el-table td.el-table__cell,
+// .el-table th.el-table__cell.is-leaf {
+//   border-color: #e2e5ea;
+// }
+.el-table .el-table__cell {
+  position: static;
+}
+.el-table--border::after,
+.el-table--group::after,
+.el-table::before,
+.el-table__fixed-right::before,
+.el-table__fixed::before {
+  background-color: #e2e5ea;
+}
+
+.el-table__fixed-right::before {
+  height: 0;
+}
+
+// 分页 样式
+.admin_pagination {
+  margin-top: 10px;
+}
+.admin_pagination .number {
+  border: 1px solid #ddd;
+  border-left: none;
+  color: #909399;
+}
+.admin_pagination .more {
+  border-right: 1px solid #ddd;
+}
+.admin_pagination .number.active {
+  color: #409eff;
+}
+.admin_pagination .btn-prev {
+  border: 1px solid #ddd;
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+  padding: 0;
+}
+.admin_pagination .btn-next {
+  border: 1px solid #ddd;
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+  padding: 0;
+  border-left: none;
+}
+.admin_pagination .btn-next > .el-icon,
+.admin_pagination .btn-prev > .el-icon {
+  color: #909399;
+  &:hover {
+    color: #409eff;
+  }
+}
+
+.inputNumber input[type='number']::-webkit-outer-spin-button,
+.inputNumber input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+  margin: 0;
+  box-shadow: 0 0 0px rgba(0, 0, 0, 0.1);
+}
+/*在firefox下移除input[number]的上下箭头*/
+.inputNumber input[type='number'] {
+  -moz-appearance: textfield;
+  box-shadow: 0 0 0px rgba(0, 0, 0, 0.1);
+}
+
+// 当页码独立于表格外的css样式
+.tableContain{
+  background: white;
+  margin-left: -8px;
+  margin-right: -8px;
+  padding: 8px 0 20px 8px;
+}
